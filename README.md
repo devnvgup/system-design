@@ -4,6 +4,7 @@ Mở `index.html` bằng trình duyệt là học được, không cần cài g�
 
 - `lessons.js`, `lessons2.js`: bài nền tảng, từ điển, danh sách dự án nhỏ
 - `cases.js`: Facebook, WhatsApp, YouTube, Uber, Amazon, Google…
+- `lessons3.js`: đi sâu Redis, Kafka, RabbitMQ, saga, Kubernetes, và hệ thống ghép tất cả
 - `sims.js`: mô phỏng tương tác
 - `engine.js`, `app.js`, `style.css`: khung trang, sơ đồ, ngôn ngữ, sáng/tối
 
