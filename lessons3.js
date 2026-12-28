@@ -198,12 +198,16 @@ lesson('big-system',4,['Ghép tất cả: hệ thống bán hàng lớn','All to
  [['Chia dữ liệu','Partitioning'],go('sharding','Sharding','Sharding'),['Thêm máy thì dời bao nhiêu?','How much moves when you add a node?']],
  [['Đồng thuận','Consensus'],go('consensus','Raft','Raft'),['Vì sao cần đa số?','Why a majority?']],
  [['Phối hợp','Coordination'],go('coordination','Gossip, khoá, CRDT','Gossip, locks, CRDTs'),['Fencing token chặn gì?','What does a fencing token stop?']],
+ [['Tranh chấp','Concurrency'],go('isolation','Isolation','Isolation'),['Write skew là gì?','What is write skew?']],
  [['Giao dịch','Transactions'],go('saga-deep','Saga thực tế','Sagas in practice'),['Đâu là pivot?','Which step is the pivot?']],
  [['Nhắn tin','Messaging'],go('kafka-deep','Kafka','Kafka'),['Commit offset lúc nào?','When do you commit offsets?']],
  [['Giao việc','Job queues'],go('rabbitmq','RabbitMQ','RabbitMQ'),['Khi nào vào dead letter?','When does a message dead-letter?']],
  [['Chống sập','Resilience'],go('resilience','Chống sập dây chuyền','Cascading failure'),['Retry ở tầng nào?','Which layer retries?']],
+ [['Mô hình đọc','Read models'],go('cqrs','CQRS','CQRS'),['Dựng lại bản đọc thế nào?','How do you rebuild a view?']],
+ [['Cô lập','Isolation of failure'],go('cells','Cell','Cells'),['Bao nhiêu % khách bị ảnh hưởng?','What share of customers is hit?']],
+ [['Bảo mật','Security'],go('security','Bảo mật','Security'),['Ai kiểm tra chủ của đơn 42?','Who checks the owner of order 42?']],
  [['Vận hành','Operations'],go('kubernetes','Kubernetes','Kubernetes'),['Cái gì không rollback được?','What cannot be rolled back?']]]},
- {p:['Còn những mảng rộng hơn trang này: bảo mật chuyên sâu, stream processing (Flink), chịu lỗi Byzantine và chứng minh hình thức (TLA+). Học chúng khi công việc cần. Trước đó, tự dựng các dự án nhỏ sẽ dạy nhiều hơn đọc thêm.','Some areas go beyond this course: deep security, stream processing (Flink), Byzantine fault tolerance and formal methods (TLA+). Learn them when work calls for it. Until then, building the small projects teaches more than further reading.']},
+ {p:['Còn những mảng rộng hơn trang này: stream processing (Flink), erasure coding, Paxos, chịu lỗi Byzantine và chứng minh hình thức (TLA+). Học chúng khi công việc cần. Trước đó, tự làm các <a href="#projects">bài thực hành</a> sẽ dạy nhiều hơn đọc thêm.','Some areas go beyond this course: stream processing (Flink), erasure coding, Paxos, Byzantine fault tolerance and formal methods (TLA+). Learn them when work calls for it. Until then, doing the <a href="#projects">labs</a> teaches more than further reading.']},
  {key:['Kiến trúc sư giỏi không phải người thêm được nhiều ô nhất, mà là người nói được nếu bỏ từng ô đi thì mất gì.','A good architect is not the one who adds the most boxes, but the one who can say what each box’s removal would cost.']},
  {quiz:[{q:['Kafka ngừng 10 phút. Khách có đặt hàng được không?','Kafka is down for 10 minutes. Can customers still order?'],o:[['Không, mọi thứ dừng','No, everything stops'],['Được, đơn ở trạng thái chờ và sự kiện nằm trong outbox','Yes, orders stay pending and events wait in the outbox']],a:1,why:['API chỉ cần ghi được vào PostgreSQL. Kafka sống lại thì bộ chuyển tiếp gửi bù.','The API only needs PostgreSQL. When Kafka returns the relay catches up.']},
  {q:['Vì sao email đi qua RabbitMQ mà không để worker đọc thẳng Kafka?','Why route emails through RabbitMQ rather than reading Kafka directly?'],o:[['Vì Kafka không gửi được email','Because Kafka cannot send email'],['Thử lại từng email mà không chặn các email sau','To retry one email without blocking those behind it']],a:1,why:['Trong Kafka, một tin lỗi chặn partition của nó. RabbitMQ ack từng tin. Nếu lượng ít, chỉ dùng Kafka với retry topic cũng được.','In Kafka a failing message blocks its partition. RabbitMQ acks each message. At low volume, Kafka alone with retry topics is fine too.']}]}]);
@@ -292,4 +296,3 @@ GLOSSARY.push(
 ['Prefetch',['Số tin chưa ack tối đa mỗi consumer RabbitMQ được giữ.','Max unacknowledged messages per RabbitMQ consumer.']],
 ['Reconciliation',['Đối chiếu dữ liệu giữa các hệ thống để tìm sai lệch.','Comparing systems to find mismatches.']]);
 GLOSSARY.sort((a,b)=>a[0].localeCompare(b[0]));
-PROJECTS.push([['11. Cửa hàng ghép đủ','11. The full shop'],['Tắt Kafka, Redis hay RabbitMQ mà không mất đơn nào','Kill Kafka, Redis or RabbitMQ and lose no orders'],['Ghép tất cả','All together']]);

@@ -119,15 +119,3 @@ const GLOSSARY=[
 ['Split brain',['Hai máy cùng tưởng mình là leader.','Two nodes both believing they lead.']],
 ['TTL',['Thời gian sống của một mục trong cache.','How long a cached item lives.']],
 ['WAL',['Log ghi trước khi sửa dữ liệu, để phục hồi sau sự cố.','Log written before data changes, for crash recovery.']]];
-
-const PROJECTS=[[['Dự án','Project'],['Chứng minh điều gì','What it proves'],['Học bài nào trước','Learn first']],
-[['1. URL shortener','1. URL shortener'],['Cache-aside giảm truy vấn database thế nào','How cache-aside cuts database queries'],'Caching'],
-[['2. Thanh toán không trừ hai lần','2. Payment that never double-charges'],['Idempotency key khi mạng mất phản hồi','Idempotency keys when replies get lost'],['Vì sao hệ phân tán khó','Why distributed systems are hard']],
-[['3. Load balancer tự viết','3. Your own load balancer'],['Round robin thua least connections khi có máy chậm','Round robin loses to least connections'],'Load balancing'],
-[['4. Vòng consistent hashing','4. Consistent hash ring'],['Thêm máy chỉ dời một phần nhỏ dữ liệu','Adding a node moves little data'],'Sharding'],
-[['5. Rate limiter với Redis','5. Rate limiter with Redis'],['Token bucket đúng trên nhiều server','A token bucket that is right across servers'],['Chống sập dây chuyền','Stopping cascading failure']],
-[['6. Chat nhiều server','6. Multi-server chat'],['Hai người ở hai server vẫn nhắn được cho nhau','Users on different servers can talk'],'WhatsApp'],
-[['7. News feed mini','7. Mini news feed'],['Push, pull và hybrid','Push, pull and hybrid'],'Facebook'],
-[['8. Flash sale','8. Flash sale'],['1.000 người tranh 10 món, không bán lố','1,000 buyers, 10 items, no overselling'],'Amazon'],
-[['9. Đặt hàng bằng saga và outbox','9. Orders with saga and outbox'],['Hỏng giữa chừng vẫn hoàn tiền đúng','Mid-way failure still refunds'],['Transaction, 2PC và Saga','Transactions, 2PC and sagas']],
-[['10. Raft thu nhỏ','10. Tiny Raft'],['Tắt leader mà không mất dữ liệu','Kill the leader, lose nothing'],'Consensus']];

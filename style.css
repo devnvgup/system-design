@@ -126,10 +126,14 @@ ul{padding-left:22px;max-width:68ch;margin:0 0 16px}li{margin-bottom:7px}.flow l
 /* home */
 .part{display:grid;gap:6px 40px;padding:26px 0;border-top:1px solid var(--line)}
 .part h2{margin:0 0 6px}.part>div p{color:var(--soft);font-size:16px}
-.part ul{list-style:none;padding:0;margin:0;max-width:none}
-.part li{margin:0;border-bottom:1px solid var(--line)}.part li:last-child{border:0}
-.part li a{display:grid;grid-template-columns:18px 1fr;gap:12px;padding:11px 0;text-decoration:none;color:var(--ink)}
-.part li a:hover b{text-decoration:underline}.part li b{color:var(--blue)}.part li span span{display:block;font-size:15.5px;color:var(--soft);line-height:1.4}
+.part ul,.labs{list-style:none;padding:0;margin:0;max-width:none}
+.part li,.labs li{margin:0;border-bottom:1px solid var(--line)}.part li:last-child,.labs li:last-child{border:0}
+.part li a,.labs li a{display:grid;grid-template-columns:18px 1fr;gap:12px;padding:11px 0;text-decoration:none;color:var(--ink)}
+.part li a:hover b,.labs li a:hover b{text-decoration:underline}.part li b,.labs li b{color:var(--blue)}.part li span span,.labs li span span{display:block;font-size:15.5px;color:var(--soft);line-height:1.4}
 @media(min-width:860px){.part{grid-template-columns:minmax(0,1fr) minmax(0,2.1fr)}}
 #q{width:100%;max-width:420px;min-height:44px;font-size:16px;padding:8px 14px;border:1px solid var(--ink);border-radius:6px;background:var(--bg);margin-bottom:10px}
 @media(prefers-reduced-motion:reduce){.dot{display:none}}
+
+/* đề thực hành */
+.lab{border:2px solid var(--blue);border-radius:6px;padding:20px 24px;margin:48px 0 0}
+.lab h2{margin:0 0 12px}.lab .meta{margin:0 0 4px}.lab ol{padding-left:22px;margin:0 0 14px;max-width:68ch}.lab li{margin-bottom:7px}

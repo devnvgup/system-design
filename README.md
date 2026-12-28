@@ -2,13 +2,15 @@
 
 Mở `index.html` bằng trình duyệt là học được, không cần cài gì. / Open `index.html` in a browser; nothing to install.
 
-- `lessons.js`, `lessons2.js`: bài nền tảng, từ điển, danh sách dự án nhỏ
+- `lessons.js`, `lessons2.js`: bài nền tảng, từ điển
 - `cases.js`: Facebook, WhatsApp, YouTube, Uber, Amazon, Google…
 - `lessons3.js`: đi sâu Redis, Kafka, RabbitMQ, saga, Kubernetes, và hệ thống ghép tất cả
+- `lessons4.js`: isolation, sửa lệch bản sao, CQRS, cell, bảo mật
+- `curriculum.js`: **thứ tự học** (`PATH`) và đề tự code sau mỗi bài (`LABS`)
 - `sims.js`: mô phỏng tương tác
 - `engine.js`, `app.js`, `style.css`: khung trang, sơ đồ, ngôn ngữ, sáng/tối
 
-Mọi chuỗi có dạng `[tiếng Việt, English]`. Thêm bài bằng `lesson(...)`, thêm sơ đồ bằng `FLOWS.ten = {...}`.
+Mọi chuỗi có dạng `[tiếng Việt, English]`. Thêm bài bằng `lesson(...)` rồi thêm id vào `PATH`, thêm sơ đồ bằng `FLOWS.ten = {...}`.
 
 ## Đưa lên VPS / Deploy
 
